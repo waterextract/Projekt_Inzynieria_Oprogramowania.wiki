@@ -1,2 +1,0 @@
-- Julia Skalij
-- Justyna Skalij
